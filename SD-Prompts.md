@@ -4,7 +4,11 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 ### Where do I get help beyond this?
 
-* You could try asking politely in the prompt-help channel in the civitai discord.
+* You could try asking politely in the prompt-help channel in the Civitai discord.
+
+### What is the BREAK keyword about?
+The [BREAK](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#break-keyword) keyword fills up the current chunk and starts a new one. What's a chunk? A set of 75 tokens, and tokens are what prompts are separated into for processing. Why would you want to do this? Possibly for emphasis, as prompt tokens near the beginning of a chunk have more impact, but that's something of an advanced topic. You may be better off using [attention emphasis syntax](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#attentionemphasis). Some people use it to control color bleed and possibly other effects; see https://www.youtube.com/watch?v=ZIvwjKaP5DI.
+
 
 ### Where do I find some prompts to try?
 
