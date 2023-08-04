@@ -1,4 +1,4 @@
-# This is actually a FAQ for Stable Diffusion on Automatic1111.
+# This is actually a FAQ for Stable Diffusion on Automatic1111, ComfyUI, and whatever else you make.
 
 First, try https://civitai.com/articles - there's a lot of stuff in there and this is just getting started.
 
