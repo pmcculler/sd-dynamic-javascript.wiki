@@ -11,6 +11,14 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 * Try saving your existing A1111 directory and installing from scratch in a new one.
 * Try installing a previous version of A1111 from github.
 
+### How do I train my own models?
+
+* Look at how to train LoRAs, Textual Inversions, and maybe even Hypernets in articles https://civitai.com/articles or by doing a simple search in YouTube.
+
+### Training is not working. Help.
+
+* Try asking politely in the Training channel in the Civitai discord.
+
 # Extensions
 
 ## ADetailer
