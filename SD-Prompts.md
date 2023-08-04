@@ -13,5 +13,7 @@ The [BREAK](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Feature
 ### Where do I find some prompts to try?
 
 * Try these:
+
 ** https://www.prompthero.com/
+
 ** Others ;)
