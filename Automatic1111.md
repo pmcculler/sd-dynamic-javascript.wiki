@@ -3,6 +3,9 @@
 
 Try turning on "Restore Faces" or installing the extension ADetailer.
 
+### Something / Everything is screwed up, what do I do?
+
+Try disabling extensions until it works again.
 
 # Extensions
 
