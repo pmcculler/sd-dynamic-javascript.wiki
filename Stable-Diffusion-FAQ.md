@@ -1,8 +1,9 @@
 # This is actually a FAQ for Stable Diffusion on Automatic1111, ComfyUI, and whatever else you make.
 
+The idea is to collect basic wisdom in a readable way.
 First, try https://civitai.com/articles - there's a lot of stuff in there and this is just getting started.
 
-Helpi## ng
+## Helping
 
 Just LMK you want to help - pgm
 
