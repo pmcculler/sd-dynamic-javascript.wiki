@@ -5,7 +5,10 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 ### Something / Everything is screwed up, what do I do?
 
+Try updating A1111.
+Try updating your extensions.
 Try disabling extensions until it works again.
+Try saving your existing A1111 directory and installing from scratch in a new one.
 
 # Extensions
 
