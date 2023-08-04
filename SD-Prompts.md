@@ -14,6 +14,6 @@ The [BREAK](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Feature
 
 * Try these:
 
-** https://www.prompthero.com/
+* * https://www.prompthero.com/
 
-** Others ;)
+* * Others ;)
