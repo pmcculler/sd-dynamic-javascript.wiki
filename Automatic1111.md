@@ -1,5 +1,10 @@
 
+### How do I make the faces real faces?
 
+Try turning on "Restore Faces" or installing the extension ADetailer.
+
+
+# Extensions
 
 ## ADetailer
 
