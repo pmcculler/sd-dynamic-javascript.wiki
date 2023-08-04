@@ -7,4 +7,4 @@ First, try https://civitai.com/articles - there's a lot of stuff in there and th
 
 Just LMK you want to help - pgm
 
-## [Automatic1111](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Automatic1111) Extensions
+## [Automatic1111](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Automatic1111)
