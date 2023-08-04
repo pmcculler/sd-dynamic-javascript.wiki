@@ -10,6 +10,8 @@ Just LMK you want to help - pgm
 
 ## [Automatic1111](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Automatic1111)
 
+## [Prompts](https://github.com/pmcculler/sd-dynamic-javascript/wiki/SD-Prompts)
+
 ## How does Stable Diffusion Work?
 
 * You'll need to learn a lot of stuff to know it all the way down (like, to electrons) but here's a nicely illustrated higher level explanation: https://jalammar.github.io/illustrated-stable-diffusion/
