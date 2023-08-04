@@ -19,6 +19,12 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 * Try asking politely in the Training channel in the Civitai discord.
 
+# Glossary
+
+### Denoising Strength
+
+* This is how much change you're enabling. Less than 0.3 means not too much, more than 0.5 means a fair amount. For example, if you set the denoising strength of an upscaler to a high value, the resulting image will have a higher resolution but might not look much like what you started with.
+
 # Extensions
 
 ## ADetailer
