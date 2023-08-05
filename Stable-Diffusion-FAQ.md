@@ -25,6 +25,10 @@ Just LMK you want to help - pgm
 
 # SDXL
 
+## Controlnet for SDXL?
+
+* Try here https://huggingface.co/SargeZT/controlnet-v1e-sdxl-depth
+
 ## Can I run SDXL on my VHS / Commodore 64 / Timex?
 
 * I really wish you could.
