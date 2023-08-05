@@ -1,6 +1,13 @@
-# This is actually a FAQ for Stable Diffusion on Automatic1111, ComfyUI, and whatever else you make.
+## This is actually a FAQ for Stable Diffusion on Automatic1111, ComfyUI, and whatever else you make.
 
 * The idea is to collect basic wisdom in a readable way. Why here? Well, I didn't see it happening anywhere else 🤷‍♀️
+
+## If you are a complete beginner
+
+* https://civitai.com/articles/41/theallys-100percent-beginner-guide-to-getting-started-in-generative-ai-art
+
+### Need more?
+
 * First, consider the NOOB FAQ: https://civitai.com/articles/530
 * Next, try https://civitai.com/articles - there's a lot of stuff in there and this is just getting started.
 
