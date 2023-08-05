@@ -44,7 +44,13 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 ### ENSD ?
 
-* Eta noise seed delta, which means an offset applied to the generation seed. If set to the magic number 31337 it causes Automatic1111 seeds to align with some other thing. NAI seeds probably. Someone should stamp of approval that please.
+* Eta noise seed delta, which means an offset applied to the generation seed. If set to the magic number 31337 it causes Automatic1111 seeds to align with NAI seeds. If you feel compelled to change yours, it's under Settings->Sampler Parameters->Eta noise seed delta.
+
+## Settings
+
+### There are all kinds of settings, like "sigma min" - what do they mean?
+
+* Let us know if you want to help out with clearly documenting any of that. 😁 
 
 # Extensions
 
