@@ -73,3 +73,7 @@ We've written some! Some reasonably detailed instructions coming. Ping if you ha
 ### I'm getting a weird error about mismatched dimensions or something?
 
 * Uncheck the optimizations listed until Settings -> Optimizations.
+
+### I was working right along and then Automatic1111 crashed and it won't even start up again, giving weird error messages like "it re-enables warnings on import" and I think it hates me.
+
+* The crash probably messed up your install in a fundamental way. Move your install directory aside, install a fresh Automatic1111, and move the LORAS and checkpoints and other models and goodies from the old install to the new one, after you see that it's working again. Sorry a reinstall sounds drastic but it works a lot and even saves time with mysterious errors and hours of debugging.
