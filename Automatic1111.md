@@ -57,3 +57,9 @@ Try turning down the denoiser strength in the dropdown options. It defaults to 0
 ### How do I make my own extension? The instructions are... vague.
 
 We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
+
+# Troubleshooting
+
+### I'm getting a weird error about mismatched dimensions or something?
+
+* Uncheck the optimizations listed until Settings -> Optimizations.
