@@ -8,7 +8,9 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 ### What is the AND keyword for?
 
-* In Automatic1111 the AND keyword (all caps) is used to stick multiple prompts together, but give them different weight (emphasis). Full explanation here https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#composable-diffusion. You might see AND_PERP or AND_SALT in the wild; those are from and for the Neutral Prompt extension.
+* In Automatic1111 the AND keyword (all caps) is used to stick multiple prompts together, but give them different weight (emphasis). Full explanation here https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#composable-diffusion.
+
+* You might see AND_PERP or AND_SALT in the wild; those are from and for the Neutral Prompt extension.
 
 ### What is the BREAK keyword about?
 
