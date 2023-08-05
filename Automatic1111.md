@@ -12,6 +12,9 @@
 * You can do a git pull, if you know how to do that.
 * Or here's a way to do it in one click or so on Windows: https://www.youtube.com/watch?v=rtUpIY9Opjs&t=511s
 
+
+## Various Problems!
+
 ### How do I make the faces real faces?
 
 Try turning on "Restore Faces" or installing the extension ADetailer.
@@ -31,6 +34,12 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 ### Training is not working. Help.
 
 * Try asking politely in the Training channel in the Civitai discord.
+
+## User Interface
+
+### I have to redo everything from scratch every time I start the UI!
+
+* Try an extension: https://github.com/ilian6806/stable-diffusion-webui-state.git
 
 # Glossary
 
