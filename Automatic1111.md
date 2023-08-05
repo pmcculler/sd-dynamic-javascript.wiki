@@ -1,4 +1,17 @@
 
+## What is it?
+
+* Automatic1111 is a front-end or interface for using Stable Diffusion. Do you need a front end? Strictly speaking... no... but you will want one in the first few minutes. And this is a good one with lots of features, extensibility, and extensions. There are others for different needs; LMK if you know of a UI comparison I can link to.
+
+### Where is it?
+
+* https://github.com/AUTOMATIC1111/stable-diffusion-webui
+
+### Where do I get it?
+
+* You can do a git pull, if you know how to do that.
+* Or here's a way to do it in one click or so on Windows: https://www.youtube.com/watch?v=rtUpIY9Opjs&t=511s
+
 ### How do I make the faces real faces?
 
 Try turning on "Restore Faces" or installing the extension ADetailer.
