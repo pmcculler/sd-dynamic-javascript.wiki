@@ -48,6 +48,10 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 # Settings
 
+### Do I choose "GPU" or "CPU" for my random number generator source?
+
+* Both will make the random numbers you need to generate images, but only the CPU setting makes it likely that you'll be able to generate the same image someone else did from a particular seed, settings, and prompt.
+
 ### There are all kinds of settings, like "sigma min" - what do they mean?
 
 * Let us know if you want to help out with clearly documenting any of that. 😁 
