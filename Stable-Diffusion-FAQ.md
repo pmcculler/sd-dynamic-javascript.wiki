@@ -23,6 +23,12 @@ Just LMK you want to help - pgm
 
 * You'll need to learn a lot of stuff to know it all the way down (like, to electrons) but here's a nicely illustrated higher level explanation: https://jalammar.github.io/illustrated-stable-diffusion/
 
+# SDXL
+
+## Can I run SDXL on my VHS / Commodore 64 / Timex?
+
+* I really wish you could.
+
 ## Is AI a problem? Are AI generated images harming artists?
 
 * Excellent questions outside the scope of this FAQ. Perhaps we will have good starting locations to learn about and discuss these questions linked here in the near future.
