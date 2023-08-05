@@ -21,11 +21,13 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 ### Something / Everything is screwed up, what do I do?
 
-* Try updating A1111.
+* Try restarting the UI, at the top of the Extensions tab.
+* Try restarting the webui, by killing the process or closing its window or however you usually do it.
 * Try updating your extensions.
 * Try disabling extensions until it works again.
+* Try updating A1111.
 * Try saving your existing A1111 directory and installing from scratch in a new one.
-* Try installing a previous version of A1111 from github.
+* Try installing a previous version of A1111 from github, in case the most recent release has a new bug.
 
 ### How do I train my own models?
 
