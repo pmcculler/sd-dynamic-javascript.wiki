@@ -41,6 +41,6 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 Try turning down the denoiser strength in the dropdown options. It defaults to 0.4, try 0.3 and play from there.
 
-## How do I make my own extension? The instructions are... vague.
+### How do I make my own extension? The instructions are... vague.
 
 We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
