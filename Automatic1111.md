@@ -29,6 +29,10 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 * Try saving your existing A1111 directory and installing from scratch in a new one.
 * Try installing a previous version of A1111 from github, in case the most recent release has a new bug.
 
+### What even is inpainting? Original? Fill? Great taste? What denoising scale should I use?
+
+* If just upscaling, denoise at around 0.2 - 0.3. Original mode, use about 0.5, for fill, use around 0.75.
+
 ### How do I train my own models?
 
 * Look at how to train LoRAs, Textual Inversions, and maybe even Hypernets in articles https://civitai.com/articles or by doing a simple search in YouTube.
