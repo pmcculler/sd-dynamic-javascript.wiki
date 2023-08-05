@@ -29,6 +29,10 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 * https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/5674
 
+### ENSD ?
+
+* Eta noise seed delta, which means an offset applied to the generation seed. If set to the magic number 31337 it causes Automatic1111 seeds to align with some other thing. NAI seeds probably. Someone should stamp of approval that please.
+
 # Extensions
 
 ## ADetailer
