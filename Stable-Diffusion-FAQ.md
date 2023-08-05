@@ -22,3 +22,7 @@ Just LMK you want to help - pgm
 ## How does Stable Diffusion Work?
 
 * You'll need to learn a lot of stuff to know it all the way down (like, to electrons) but here's a nicely illustrated higher level explanation: https://jalammar.github.io/illustrated-stable-diffusion/
+
+## Is AI a problem? Are AI generated images harming artists?
+
+* Excellent questions outside the scope of this FAQ. Perhaps we will have good starting locations to learn about and discuss these questions linked here in the near future.
