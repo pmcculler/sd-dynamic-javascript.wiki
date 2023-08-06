@@ -61,6 +61,8 @@
 
 * This is how much change you're enabling. Less than 0.3 means not too much, more than 0.5 means a fair amount. For example, if you set the denoising strength of an upscaler to a high value, the resulting image will have a higher resolution but might not look much like what you started with.
 
+* To adjust denoising in increments in the X/Y/Z plot script, use '0.15-0.6 (+0.05)' which will proceed from denoise strength 0.15 to strength 0.6 in increments of 0.05.
+
 ### ENSD ?
 
 * Eta noise seed delta, which means an offset applied to the generation seed. If set to the magic number 31337 it causes Automatic1111 seeds to align with NAI seeds. If you feel compelled to change yours, it's under Settings->Sampler Parameters->Eta noise seed delta.
