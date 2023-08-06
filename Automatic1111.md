@@ -35,7 +35,7 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 ### How do I train my own models?
 
-* Look at how to train LoRAs, Textual Inversions, and maybe even Hypernets in articles https://civitai.com/articles or by doing a simple search in YouTube.
+* Out of scope of the FAQ to cover in detail, but take a look at this: https://civitai.com/models/22530/guide-make-your-own-loras-easy-and-free and then look at how to train LoRAs, Textual Inversions, and maybe even Hypernets in articles https://civitai.com/articles or by doing a simple search in YouTube.
 
 ### Training is not working. Help.
 
