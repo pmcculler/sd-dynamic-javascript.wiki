@@ -1,6 +1,6 @@
-## This is actually a FAQ for Stable Diffusion on Automatic1111, ComfyUI, and whatever else you make.
+## This is a FAQ for Stable Diffusion on Automatic1111, ComfyUI, and whatever else you make.
 
-* The idea is to collect basic wisdom in a readable way. Why here? Well, I didn't see it happening anywhere else 🤷‍♀️
+* The idea is to collect basic wisdom in a readable way. Why here? Well, I didn't see it happening anywhere else 🤷‍♀️ - right now mostly it's to collect resources and answers from and for folks on the Civitai discord server.
 
 ## If you are a complete beginner
 
