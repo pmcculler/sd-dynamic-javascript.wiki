@@ -106,7 +106,7 @@
 
 * Yes, though how well they in particular will combine is unknown, you'll have to experiment.
 
-### How do I make my own extension? The instructions are... vague.
+## How do I make my own extension? The instructions are... vague.
 
 * We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
 
