@@ -58,7 +58,7 @@
 
 * * Articles on Civitai https://civitai.com/articles
 
-* * A simple search in YouTube.
+* * Search Youtube, there's good Stable Diffusion stuff there.
 
 ### Training is not working. Help.
 
