@@ -17,7 +17,11 @@
 
 ### How do I make the faces real faces?
 
-Try turning on "Restore Faces" or installing the extension ADetailer.
+* Try turning on "Restore Faces" or installing the extension ADetailer.
+
+### Why can't I make my ranger/barbarian/dragonoid hold a sword?!
+
+* Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent.
 
 ### Something / Everything is screwed up, what do I do?
 
@@ -77,11 +81,11 @@ Try turning on "Restore Faces" or installing the extension ADetailer.
 
 ### How do I make the faces not all look the same?
 
-Try turning down the denoiser strength in the dropdown options. It defaults to 0.4, try 0.3 and play from there.
+* Try turning down the denoiser strength in the dropdown options. It defaults to 0.4, try 0.3 and play from there.
 
 ### How do I make my own extension? The instructions are... vague.
 
-We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
+* We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
 
 # Troubleshooting
 
