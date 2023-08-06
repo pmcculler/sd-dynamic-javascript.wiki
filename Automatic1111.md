@@ -50,7 +50,15 @@
 
 ### How do I train my own models?
 
-* Out of scope of the FAQ to cover in detail, but take a look at this: https://civitai.com/models/22530/guide-make-your-own-loras-easy-and-free and then look at how to train LoRAs, Textual Inversions, and maybe even Hypernets in articles https://civitai.com/articles or by doing a simple search in YouTube.
+* Out of scope of the FAQ to cover in detail, but take a look at
+
+* * https://civitai.com/models/22530/guide-make-your-own-loras-easy-and-free
+
+* * https://rentry.co/59xed3
+
+* * Articles on Civitai https://civitai.com/articles
+
+* * A simple search in YouTube.
 
 ### Training is not working. Help.
 
