@@ -26,7 +26,7 @@
 
 * Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent.
 
-### How can I get multiple characters on the same backgroung?
+### How can I get multiple characters on the same background?
 
 * Maybe this extension can help you? https://github.com/Extraltodeus/multi-subject-render
 
