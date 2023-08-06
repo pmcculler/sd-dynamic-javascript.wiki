@@ -96,9 +96,13 @@
 
 * Try turning down the denoiser strength in the dropdown options. It defaults to 0.4, try 0.3 and play from there.
 
-## Controlnets
+## Controlnet
 
 ### Can I use multiple OpenPose controlnets at the same time?
+
+### Can I... 
+
+* Here's a guide to Controlnet: https://stable-diffusion-art.com/controlnet/ 
 
 * Yes, though how well they in particular will combine is unknown, you'll have to experiment.
 
