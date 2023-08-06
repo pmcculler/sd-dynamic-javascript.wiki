@@ -12,8 +12,11 @@
 * You can do a git pull, if you know how to do that.
 * Or here's a way to do it in one click or so on Windows: https://www.youtube.com/watch?v=rtUpIY9Opjs&t=511s
 
-
 ## Various Problems!
+
+### My colors don't affect the right things, or bleed all over the place! Help!
+
+* You can do some bleeding control with the BREAK keyword, but finer control is available through an extension! https://github.com/hnmr293/sd-webui-cutoff
 
 ### How do I make the faces real faces?
 
