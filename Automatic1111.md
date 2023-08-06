@@ -26,6 +26,12 @@
 
 * Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent.
 
+### How can I get multiple characters on the same backgroung?
+
+* Maybe this extension can help you? https://github.com/Extraltodeus/multi-subject-render
+
+* Otherwise, it could be inpainting for you.
+
 ### Why are my images pale and faded?
 
 * You need a VAE to add some color!
