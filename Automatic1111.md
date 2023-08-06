@@ -23,6 +23,14 @@
 
 * Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent.
 
+### Why are my images pale and faded?
+
+* You need a VAE to add some color!
+
+* * Here's one well used for Anime: https://huggingface.co/fp16-guy/anything_kl-f8-anime2_vae-ft-mse-840000-ema-pruned_vae_clearvae_fp16_cleaned/blob/main/kl-f8-anime2_fp16.safetensors
+
+* * There are others well used for more realistic images, such as... link, please? 👀 
+
 ### Something / Everything is screwed up, what do I do?
 
 * Try restarting the UI, at the top of the Extensions tab.
