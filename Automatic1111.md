@@ -75,7 +75,7 @@
 
 * Try asking politely in the Training channel in the Civitai discord.
 
-### Hires fix or upscaling causes junk to appear, or just changes everything!
+### Upscaling or Hires fix causes junk to appear, or just changes everything!
 
 * Turn the denoising value to below 0.3 and try again. Denoising is in the glossary.
 
