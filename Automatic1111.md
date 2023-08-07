@@ -77,6 +77,8 @@
 
 * Try an extension: https://github.com/ilian6806/stable-diffusion-webui-state.git
 
+* You can also edit ui-config.json in the main install directory, but make a backup copy, be careful, and be aware that updating to a new version may overwrite your changes.
+
 # Glossary
 
 ### Clip Skip
