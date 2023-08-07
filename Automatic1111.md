@@ -14,6 +14,10 @@
 
 ## Various Problems!
 
+### I can't switch to this cool checkpoint, it gives me an error ""Error while deserializing header: MetadataIncompleteBuffer" !
+
+* The file is incomplete or corrupted. Delete the checkpoint file (in stable-diffusion-webui/models/Stable-diffusion unless you moved it) and download it again. Sorry!
+
 ### My colors don't affect the right things, or bleed all over the place! Help!
 
 * You can do some bleeding control with the BREAK keyword, but finer control is available through an extension! https://github.com/hnmr293/sd-webui-cutoff
