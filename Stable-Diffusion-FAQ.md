@@ -19,6 +19,10 @@ Just LMK you want to help - pgm
 
 ## [Prompts](https://github.com/pmcculler/sd-dynamic-javascript/wiki/SD-Prompts)
 
+## What are these Samplers of which you speak?
+
+* https://stable-diffusion-art.com/samplers/
+
 ## How does Stable Diffusion Work?
 
 * You'll need to learn a lot of stuff to know it all the way down (like, to electrons) but here's a nicely illustrated higher level explanation: https://jalammar.github.io/illustrated-stable-diffusion/
