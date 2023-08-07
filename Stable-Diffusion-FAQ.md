@@ -37,6 +37,10 @@ Just LMK you want to help - pgm
 
 * I really wish you could.
 
+## Where do I find these Upscalers? There are so many?
+
+* I dunno try this, I thought the wiki was better but they didn't ask me and moved: https://openmodeldb.info/
+
 ## Is AI a problem? Are AI generated images harming artists?
 
 * Excellent questions outside the scope of this FAQ. Perhaps we will have good starting locations to learn about and discuss these questions linked here in the near future.
