@@ -28,6 +28,10 @@
 
 * You can do some bleeding control with the BREAK keyword, but finer control is available through an extension! https://github.com/hnmr293/sd-webui-cutoff
 
+### The eyes won't render right and-
+
+* Yes, it will do that. Try using one of several LoRAs focused on fixing up eyes found on Civitai. There are other techniques such as inpainting or eye mask detection that can assist as well.
+
 ### How do I make the faces real faces?
 
 * Try turning on "Restore Faces" or installing the extension ADetailer.
