@@ -2,11 +2,11 @@
 
 * The idea is to collect basic wisdom in a readable way. Why here? Well, I didn't see it happening anywhere else 🤷‍♀️ - right now mostly it's to collect resources and answers from and for folks on the Civitai discord server.
 
-## If you are a complete beginner
+## 1. If you are a complete beginner
 
 * https://civitai.com/articles/41/theallys-100percent-beginner-guide-to-getting-started-in-generative-ai-art
 
-### Need more?
+### 2. Need more than this FAQ?
 
 * First, consider the NOOB FAQ: https://civitai.com/articles/530
 * Next, try https://civitai.com/articles - there's a lot of stuff in there and this is just getting started.
@@ -18,6 +18,10 @@ Just LMK you want to help - pgm
 ## [Automatic1111](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Automatic1111)
 
 ## [Prompts](https://github.com/pmcculler/sd-dynamic-javascript/wiki/SD-Prompts)
+
+## Can I use anime and realism models and checkpoints and whatnot together?
+
+* ...maybe. You'll have to try it out, but keep in mind they may not have been tested for that capability.
 
 ## What are these Samplers of which you speak?
 
