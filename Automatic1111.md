@@ -75,6 +75,10 @@
 
 * Try asking politely in the Training channel in the Civitai discord.
 
+### Hires fix or upscaling causes junk to appear, or just changes everything!
+
+* Turn the denoising value to below 0.3 and try again. Denoising is in the glossary.
+
 ## User Interface
 
 ### I have to redo everything from scratch every time I start the UI!
