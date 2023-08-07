@@ -18,6 +18,12 @@
 
 * The file is incomplete or corrupted. Delete the checkpoint file (in stable-diffusion-webui/models/Stable-diffusion unless you moved it) and download it again. Sorry!
 
+### Automatic1111 has gone nuts telling me some file or directory doesn't exist, and it doesn't even exist!
+
+* The error message looks like this: "FileNotFoundError: [Errno 2] No such file or directory: 'C:\Users\BLAH\AppData\Local\Temp\gradio\tmpBLAH.png'"
+
+* This is a bug. Creating the directory yourself will get you past it. Sorry.
+
 ### My colors don't affect the right things, or bleed all over the place! Help!
 
 * You can do some bleeding control with the BREAK keyword, but finer control is available through an extension! https://github.com/hnmr293/sd-webui-cutoff
