@@ -6,7 +6,7 @@
 
 * https://civitai.com/articles/41/theallys-100percent-beginner-guide-to-getting-started-in-generative-ai-art
 
-### 2. Need more than this FAQ?
+## 2. Need more than this FAQ?
 
 * First, consider the NOOB FAQ: https://civitai.com/articles/530
 * Next, try https://civitai.com/articles - there's a lot of stuff in there and this is just getting started.
@@ -22,6 +22,11 @@ Just LMK you want to help - pgm
 ## Can I use anime and realism models and checkpoints and whatnot together?
 
 * ...maybe. You'll have to try it out, but keep in mind they may not have been tested for that capability.
+
+
+## Safetensors files, what even are they? Can I look inside?
+
+* I think with scripts? Check this out to get started: https://huggingface.co/docs/safetensors/metadata_parsing
 
 ## What are these Samplers of which you speak?
 
