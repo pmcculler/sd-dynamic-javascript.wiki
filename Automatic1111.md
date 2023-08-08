@@ -59,6 +59,7 @@
 * Try restarting the UI, at the top of the Extensions tab.
 * Try restarting the webui, by killing the process or closing its window or however you usually do it.
 * Try switching to a different type of browser, like Chrome/Firefox.
+* Reboot your computer.
 * Try updating your extensions.
 * Try disabling extensions until it works again.
 * Try updating A1111.
