@@ -7,5 +7,3 @@ The FAQ!
 # [Automatic1111](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Automatic1111)
 
 # [Prompts](https://github.com/pmcculler/sd-dynamic-javascript/wiki/SD-Prompts)
-
-Pages listed on the right for now.
