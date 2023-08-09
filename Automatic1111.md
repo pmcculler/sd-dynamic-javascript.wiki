@@ -28,6 +28,8 @@
 
 * You can do some bleeding control with the BREAK keyword, but finer control is available through an extension! https://github.com/hnmr293/sd-webui-cutoff
 
+* Once you have it, you do this. Want a tree with green leaves and a tree with purple leaves? Prompt: "a tree with green leaves, a tree with purple leaves". Then with the extension you specify the 'target tokens' green and purple. That should do it. If you need to go beyond what this extension does, look at the latent coupling extension, the regional prompting extension, and inpainting.
+
 ### The eyes won't render right and-
 
 * Yes, it will do that. Try using one of several LoRAs focused on fixing up eyes found on Civitai. There are other techniques such as inpainting or eye mask detection that can assist as well.
