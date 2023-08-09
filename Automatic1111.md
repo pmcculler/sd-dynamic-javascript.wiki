@@ -140,6 +140,11 @@
 
 ### Can I use multiple OpenPose controlnets at the same time?
 
+
+### Can I train Controlnet myself?
+
+* Here's the guide on how to do that: https://github.com/lllyasviel/ControlNet/blob/main/docs/train.md
+
 ### Can I... 
 
 * Here's a guide to Controlnet: https://stable-diffusion-art.com/controlnet/ 
