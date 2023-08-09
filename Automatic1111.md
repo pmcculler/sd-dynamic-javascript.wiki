@@ -146,6 +146,10 @@
 
 * Yes, though how well they in particular will combine is unknown, you'll have to experiment.
 
+### This eye mask extension wants CMAKE? Which wants DLIB? Who are these people? Is this a soap opera?
+
+* This extension https://github.com/ilian6806/stable-diffusion-webui-eyemask wants cmake, which is here https://cmake.org/download/ and on Windows follow this guide https://www.geeksforgeeks.org/how-to-install-dlib-library-for-python-in-windows-10/ for getting DLIB installed. It's apparently vital to get the right version of Visual Studio installed, install DLIB for all users, etc.
+
 ## How do I make my own extension? The instructions are... vague.
 
 * We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
