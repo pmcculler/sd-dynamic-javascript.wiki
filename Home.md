@@ -1,6 +1,6 @@
 The FAQ!
 
-# [Stable Diffusion](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Stable-Diffusion-FAQ)Stable Diffusion
+# [Stable Diffusion](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Stable-Diffusion-FAQ)
 
 # [Civitai](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Civitai)
 
