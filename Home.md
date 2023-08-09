@@ -1,8 +1,9 @@
 The FAQ!
 
-# Stable Diffusion
+# [Stable Diffusion](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Stable-Diffusion-FAQ)Stable Diffusion
 
 # [Automatic1111](https://github.com/pmcculler/sd-dynamic-javascript/wiki/Automatic1111)
 
+# Civitai
 
 Pages listed on the right for now.
