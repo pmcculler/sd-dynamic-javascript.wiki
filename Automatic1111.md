@@ -1,5 +1,5 @@
 
-## What is it?
+### What is it?
 
 * Automatic1111 is a front-end or interface for using Stable Diffusion. Do you need a front end? Strictly speaking... no... but you will want one in the first few minutes. And this is a good one with lots of features, extensibility, and extensions. There are others for different needs; LMK if you know of a UI comparison I can link to.
 
