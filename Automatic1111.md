@@ -98,6 +98,10 @@
 
 * You can also edit ui-config.json in the main install directory, but make a backup copy, be careful, and be aware that updating to a new version may overwrite your changes.
 
+### At least one of my styles doesn't seem to be working/applying correctly??
+
+* Do you have the infolk comment extension, and end your prompt on a # comment line? Yeah, the styles are appended right onto it and thereby at least partially commented out. Either end on something else or make sure there's a newline before the important part of your style.
+
 # Glossary
 
 ### Clip Skip
