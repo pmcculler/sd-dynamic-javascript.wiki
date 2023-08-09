@@ -52,7 +52,7 @@
 
 * * Here's one well used for Anime: https://huggingface.co/fp16-guy/anything_kl-f8-anime2_vae-ft-mse-840000-ema-pruned_vae_clearvae_fp16_cleaned/blob/main/kl-f8-anime2_fp16.safetensors
 
-* * There are others well used for more realistic images, such as... link, please? 👀 
+* * There are others well used for more realistic images, such as this one. https://civitai.com/models/76118/vae-ft-mse-840000-ema-pruned 👀 
 
 ### Something / Everything is screwed up, what do I do?
 
