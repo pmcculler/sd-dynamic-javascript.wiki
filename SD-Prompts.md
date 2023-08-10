@@ -24,6 +24,10 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 * So for example, '(bananas:0)' vs '[bananas::0]. In both cases the word has a negligible effect, but under testing we see that it's not the same negligible effect.
 
+### What are tokens?
+
+* It's the parts that Stable Diffusion breaks your text prompt into before if affects the software; surprisingly, perhaps, some words become 2 tokens, and others are effectively synonyms. To visualize as short prompt as token relationships, try this extension: https://github.com/hnmr293/sd-webui-evviz2 and to break prompt words into tokens and look for synonyms and more, take a look at this extension TokenMixer: https://github.com/Nekos4Lyfe/TokenMixer
+
 ### Where do I find some prompts to try?
 
 * Try these:
