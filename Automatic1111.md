@@ -84,6 +84,8 @@
 
 * * Search Youtube, there's good Stable Diffusion stuff there.
 
+* If you're worried about what rank to pick or resize to, this article would argue for fewer: https://github.com/cloneofsimo/lora/discussions/37
+
 ### Training is not working. Help.
 
 * Try asking politely in the Training channel in the Civitai discord.
