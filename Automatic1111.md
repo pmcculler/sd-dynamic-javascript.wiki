@@ -72,6 +72,14 @@
 * Try saving your existing A1111 directory and installing from scratch in a new one.
 * Try installing a previous version of A1111 from github, in case the most recent release has a new bug.
 
+### My extensions are apparently incompatible! What now?
+
+* You could politely ask the extension authors to resolve the issue. (Or if you are coding wizard do it yourself and share.) You could turn one and the on and off as needed to use one and the other. Or you could have parallel installations of A1111 with different extensions installed. Or you could find a different workflow or UI entirely, sorry.
+
+### The extent of my affections are destroying me!
+
+* Those are song lyrics, not a problem with A1111. Probably.
+
 ### What even is inpainting? Original? Fill? Great taste? What denoising scale should I use?
 
 * If just upscaling, denoise at around 0.2 - 0.3. Original mode, use about 0.5, for fill, use around 0.75.
