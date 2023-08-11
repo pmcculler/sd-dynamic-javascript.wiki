@@ -42,6 +42,10 @@
 
 * Try turning on "Restore Faces" or installing the extension ADetailer https://github.com/Bing-su/adetailer.
 
+### I always get two identical image gens instead of one. What's the deal?
+
+* You might have this thing called "Steps animation" - try turning it off? If not lmk.
+
 ### Why can't I make my ranger/barbarian/dragonoid hold a sword?!
 
 * Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent.
