@@ -40,7 +40,9 @@ Just LMK you want to help - pgm
 
 ## Controlnet for SDXL?
 
-* Try here https://huggingface.co/SargeZT/controlnet-v1e-sdxl-depth
+* Yeah apparently, see https://www.youtube.com/watch?v=5uz-HmN36ao
+
+* And maybe look here https://huggingface.co/SargeZT/controlnet-v1e-sdxl-depth
 
 ## Can I run SDXL on my VHS / Commodore 64 / Timex?
 
