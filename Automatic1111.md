@@ -24,6 +24,10 @@
 
 * This is a bug. Creating the directory yourself will get you past it. Sorry.
 
+### My console is spammed with messages about connecting to 127.0.0.1/api/predict???
+
+* Try disabling the de-oldify extension?
+
 ### My colors don't affect the right things, or bleed all over the place! Help!
 
 * You can do some bleeding control with the BREAK keyword, but finer control is available through an extension! https://github.com/hnmr293/sd-webui-cutoff
