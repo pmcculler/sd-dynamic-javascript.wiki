@@ -44,7 +44,7 @@
 
 ### I always get two identical image gens instead of one. What's the deal?
 
-* You might have this thing called "Steps animation" - try turning it off? If not lmk.
+* One is the "grid" of one images. You can turn it off in the case that there's just one image generated somewhere in Settings.
 
 ### Why can't I make my ranger/barbarian/dragonoid hold a sword?!
 
