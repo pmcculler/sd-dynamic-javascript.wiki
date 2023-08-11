@@ -40,7 +40,7 @@
 
 ### How do I make the faces real faces?
 
-* Try turning on "Restore Faces" or installing the extension ADetailer.
+* Try turning on "Restore Faces" or installing the extension ADetailer https://github.com/Bing-su/adetailer.
 
 ### Why can't I make my ranger/barbarian/dragonoid hold a sword?!
 
