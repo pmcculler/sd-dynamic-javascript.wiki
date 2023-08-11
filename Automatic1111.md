@@ -98,6 +98,10 @@
 
 * If you're worried about what rank to pick or resize to, this article would argue for fewer: https://github.com/cloneofsimo/lora/discussions/37
 
+### I get an error in kohya_ss about a kernel something on line 167...
+
+* This really is beyond the scope of this FAQ but... 1000 series cards can't use the default optimizer, try switching to lion?
+
 ### Training is not working. Help.
 
 * Try asking politely in the Training channel in the Civitai discord.
@@ -156,6 +160,7 @@
 
 ### Can I use multiple OpenPose controlnets at the same time?
 
+* Maybe? Try it.
 
 ### Can I train Controlnet myself?
 
