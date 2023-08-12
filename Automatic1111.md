@@ -162,7 +162,7 @@
 
 * Yes - https://github.com/AlUlkesh/sd_delete_button - keep in mind it always deletes the last rendered image.
 
-### Is there an extension for letting me have wildcards and random selection in my prompts?
+### Is there an extension for letting me have wildcards and random selection or random weights in my prompts?
 
 * Yes, at least 3: Wildcards, Dynamic Prompts, and Unprompted. All in Available under the Extensions tab, unselect 'Ads' to see Unprompted in results.
 
@@ -207,6 +207,12 @@
 ### This eye mask extension wants CMAKE? Which wants DLIB??
 
 * This extension https://github.com/ilian6806/stable-diffusion-webui-eyemask wants cmake, which is here https://cmake.org/download/ and on Windows follow this guide https://www.geeksforgeeks.org/how-to-install-dlib-library-for-python-in-windows-10/ for getting DLIB installed. It's apparently vital to get the right version of Visual Studio installed, install DLIB for all users, etc.
+
+## Dynamic Prompts
+
+### Can I use random weights for words/tokens/phrases and loras?
+
+* Yes. Syntax is (hello world:{0.1|0.5|0.9|1.1}) or <lora:myneatlora:{0.2|0.4|1.8}> - fill in with numbers you want, or use wildcards to fetch them from a file. Caveat: using variant selection like this on a lora may mean that the lora does not appear in Hires Fix rendering. Words and phrases work fine.
 
 ## How do I make my own extension? The instructions are... vague.
 
