@@ -164,6 +164,10 @@
 
 * Try turning down the denoiser strength in the dropdown options. It defaults to 0.4, try 0.3 and play from there.
 
+## What's the best extension?
+
+* I dunno probably infolk comment? It's like 8 lines of code and super useful. Wait you didn't mean in terms of code elegance?
+
 ## Controlnet
 
 ### Can I use multiple OpenPose controlnets at the same time?
