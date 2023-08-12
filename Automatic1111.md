@@ -158,6 +158,26 @@
 
 # Extensions
 
+### Is there an extension for deleting images I don't like?
+
+* Yes - https://github.com/AlUlkesh/sd_delete_button - keep in mind it always deletes the last rendered image.
+
+### Is there an extension for letting me have wildcards and random selection in my prompts?
+
+* Yes, at least 3: Wildcards, Dynamic Prompts, and Unprompted. All in Available under the Extensions tab, unselect 'Ads' to see Unprompted in results.
+
+### Is there an extension that lets me using a programming language?
+
+* Yes, and there are a couple of different ways to integrate a programming language in Automatic1111.
+
+* * To control to flow of image generation, there's the built in Python custom code script (use --allow-code on your webui command line to see the script appear), a and a Lua extension
+
+* * To embed code in the prompt box, there's a Javascript extension.
+
+### Is there an extension for letting me make an image grid?
+
+* The script X/Y/Z Plot, standard with Automatic1111, will let you do that for 1 to 3 dimensions (variables). For more ambitious grids with unlimited dimensions there is an Infinity Grid extension.
+
 ## ADetailer
 
 ### How do I make the faces not all look the same?
