@@ -212,7 +212,7 @@
 
 ### Can I use random weights for words/tokens/phrases and loras?
 
-* Yes. Syntax is (hello world:{0.1|0.5|0.9|1.1}) or <lora:myneatlora:{0.2|0.4|1.8}> - fill in with numbers you want, or use wildcards to fetch them from a file. Caveat: using variant selection like this on a lora may mean that the lora does not appear in Hires Fix rendering. Words and phrases work fine.
+* Yes. Syntax is (hello world:{0.1|0.5|0.9|1.1}) or \<lora:myneatlora:{0.2|0.4|1.8}\> - fill in with numbers you want, or use wildcards to fetch them from a file. Caveat: using variant selection like this on a lora may mean that the lora does not appear in Hires Fix rendering. Words and phrases work fine.
 
 ## How do I make my own extension? The instructions are... vague.
 
