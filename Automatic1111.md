@@ -110,6 +110,10 @@
 
 * Try asking politely in the Training channel in the Civitai discord.
 
+### I upgraded my video card at great expense, and now everything renders like crap!
+
+* Stop webui. Delete the venv folder in A1111 to delete the driver specific cache. Restart. Cooking with fire! 
+
 ### Upscaling or Hires fix causes junk to appear, or just changes everything!
 
 * Turn the denoising value to below 0.3 and try again. Denoising is in the glossary.
