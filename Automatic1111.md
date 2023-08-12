@@ -214,6 +214,10 @@
 
 * Yes. Syntax is (hello world:{0.1|0.5|0.9|1.1}) or \<lora:myneatlora:{0.2|0.4|1.8}\> - fill in with numbers you want, or use wildcards to fetch them from a file. Caveat: using variant selection like this on a lora may mean that the lora does not appear in Hires Fix rendering. Words and phrases work fine.
 
+### When I use Dynamic Prompts (or other prompt magic) in Automatic1111 Styles, the syntax just gets dumped raw in the final prompt without getting processed, what do I do?
+
+* Style contents are appended to the positive and negative prompts late, after Dynamic Prompts and similar extensions have already run, so it won't get processed. Either do not use prompt magic in Styles, or use the Apply Styles button before generating. Apply Styles will paste the styles in immediately, so they *will* be processed during image generation, but it also clears the Styles dropdown, which can be frustrating over time.
+
 ## How do I make my own extension? The instructions are... vague.
 
 * We've written some! Some reasonably detailed instructions coming. Ping if you have immediate questions.
