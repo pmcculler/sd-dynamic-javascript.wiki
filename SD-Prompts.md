@@ -22,7 +22,7 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 ### What's the difference in Automatic1111 between setting a word to weight 0 and using prompt editing to remove it at step 0?
 
-* So for example, '(bananas:0)' vs '[bananas::0]. In both cases the word has a negligible effect, but under testing we see that it's not the same negligible effect.
+* So for example, '(bananas:0)' vs '[bananas::0]. In both cases the word has a negligible effect, but under testing we see that it's not the _same_ negligible effect. Don't know why you would pick one over the other. Oh, why would you even do this? I dunno. I use it to identify prompt templates.
 
 ### What are tokens?
 
