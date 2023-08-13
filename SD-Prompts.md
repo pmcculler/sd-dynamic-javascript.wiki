@@ -8,7 +8,7 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 ### How the heck do I orient the picture to the subject??
 
-* This is a pretty comprehensive overview of the terms from photography that can be inserted into prompts to hint how you want the viewpoint oriented in terms of distance and angle to the subject. Note that it *is* written in Chinese, but machine translation seems to be pretty effective to English, anyway. https://blog.256pages.com/stable-diffusion-prompt-distance/
+* Here is a pretty comprehensive overview of the terms from photography that can be inserted into prompts to hint how you want the viewpoint oriented in terms of distance and angle to the subject. Note that it *is* written in Chinese, but machine translation seems to be pretty effective to English, anyway. https://blog.256pages.com/stable-diffusion-prompt-distance/
 
 ### What is the AND keyword for?
 
