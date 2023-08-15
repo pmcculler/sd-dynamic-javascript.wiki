@@ -25,9 +25,11 @@ Just LMK you want to help - pgm
 
 ## Safetensors files, what even are they? Can I look inside?
 
-* Yes, try this. https://github.com/by321/safetensors_util
+* The first formats for files to store and transmit loras, checkpoints, and so on were not very secure. Thus came safetensors.
 
-* Also with custom scripts. Check this out to get started: https://huggingface.co/docs/safetensors/metadata_parsing
+* Yes, you can look inside, try this. https://github.com/by321/safetensors_util
+
+* Also you can look inside with custom scripts, I've seen a few. Check this out to get started: https://huggingface.co/docs/safetensors/metadata_parsing
 
 ## What are these Samplers of which you speak?
 
