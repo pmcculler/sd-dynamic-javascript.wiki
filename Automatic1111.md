@@ -162,6 +162,12 @@
 
 # Extensions
 
+### What's an extension?
+
+* Extensions add features to A1111 or change the way it works, many are third party. Lots can be found in the main index, look in the 'Extensions' tab in A1111, click on the 'Available' sub-tab and press the Load From button to get a list. These are curated at least a little bit before they are added to the list, but not afterwards, so the extensions are not guaranteed to do what you want or even what they say they will, but they do usually work, especially if they are recently updated.
+
+* * There are many extensions *not* in the main index that you can install if you find them, they will have install instructions.
+
 ### Is there an extension for deleting images I don't like?
 
 * Yes - https://github.com/AlUlkesh/sd_delete_button - keep in mind it always deletes the last rendered image.
