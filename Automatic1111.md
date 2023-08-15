@@ -42,6 +42,10 @@
 
 * Try turning on "Restore Faces" or installing the extension ADetailer https://github.com/Bing-su/adetailer.
 
+### Wait what's this ADetailer thing?
+
+* It's an extension for A1111; extensions add features to A1111 or change the way it works. ADetailer, or After Detailer, takes a pass at images right at the end of the generation process, and it will try to correct things for you. If you select a "face model" it will look for and "fix" faces - I find it to be fantastically good at that, much better than "Restore faces" - and if you select the hand model, it will look for and try to fix hands - I find it's not as good at that, but it sometimes works. You can select both models, too, or in Settings you can make it so you can select several models at once. ADetailer adds some time to image generation while it looks for faces and hands and what not, as you ask it to, but I feel it's quite worthwhile. Here's the extension information with how to use and install it: https://github.com/Bing-su/adetailer
+
 ### I always get two identical image gens instead of one. What's the deal?
 
 * One is the "grid" of one images. You can turn it off in the case that there's just one image generated somewhere in Settings.
