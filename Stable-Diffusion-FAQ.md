@@ -25,7 +25,9 @@ Just LMK you want to help - pgm
 
 ## Safetensors files, what even are they? Can I look inside?
 
-* I think with scripts? Check this out to get started: https://huggingface.co/docs/safetensors/metadata_parsing
+* Yes, try this. https://github.com/by321/safetensors_util
+
+* Also with custom scripts. Check this out to get started: https://huggingface.co/docs/safetensors/metadata_parsing
 
 ## What are these Samplers of which you speak?
 
