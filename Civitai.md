@@ -10,3 +10,8 @@
 ### Can I use this model for commercial purposes-
 
 * Maybe. Check the model description on Civitai, like so.
+![Visual layout of how to determine model licensing agreements.](https://github.com/pmcculler/wiki-assets/blob/984210058a52e2ad5f6a38069528cd7029875ef1/Screenshot_2023-08-16-16-46-28-027_com.vivaldi.browser-edit.jpg)
+
+#### It says I can't but I reaaaally wanna
+
+* Your only option is to contact the model author and ask for a different license. Or you could be a criminal, I guess.
