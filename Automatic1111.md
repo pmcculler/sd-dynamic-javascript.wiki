@@ -90,7 +90,9 @@
 
 ### What even is inpainting? Original? Fill? Great taste? What denoising scale should I use?
 
-* If just upscaling, denoise at around 0.2 - 0.3. Original mode, use about 0.5, for fill, use around 0.75.
+* Inpainting is when you mask part of an image and ask the AI to generate a replacement for that part of the image; it could look a lot like what was there before, or nothing like it. As an example, you could mask part of the ocean and horizon and ask A1111 to draw a ship on the sea... and it will! Handy also for asking the AI to give something a second or third or fiftieth try, like, say... hands.
+
+* Denoising in img2img: if just upscaling, denoise at around 0.2 - 0.3. Original mode, use about 0.5, for fill, use around 0.75.
 
 ### How do I train my own models?
 
