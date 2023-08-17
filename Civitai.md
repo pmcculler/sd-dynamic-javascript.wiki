@@ -15,3 +15,7 @@
 #### It says I can't but I reaaaally wanna
 
 * Your only option is to contact the model author and ask for a different license. Or you could be a criminal, I guess.
+
+### Can I post videos or moving images to Civitai?
+
+* Yes, but they must be in an mp4 or webm container format.
