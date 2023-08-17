@@ -29,7 +29,9 @@ Just LMK you want to help - pgm
 
 * Yes, you can look inside, try this. https://github.com/by321/safetensors_util
 
-* Also you can look inside with custom scripts, I've seen a few. Check this out to get started: https://huggingface.co/docs/safetensors/metadata_parsing
+* Also, kohya_ss comes with a command line tool for safetensor metadata extraction, tools/show_metadata.py
+
+* There is also a file format spec: https://huggingface.co/docs/safetensors/metadata_parsing
 
 ## What are these Samplers of which you speak?
 
