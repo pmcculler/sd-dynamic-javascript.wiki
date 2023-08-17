@@ -124,6 +124,12 @@
 
 * Turn the denoising value to below 0.3 and try again. Denoising is in the glossary.
 
+* Try changing the seed to random (-1) and running it again, maybe more than once.
+
+* Tweak the CFG in either direction (probably up?) and try again.
+
+* A different upscaler (see elsewhere in the FAQ) may produce results you find more pleasing.
+
 ## User Interface
 
 ### I have to redo everything from scratch every time I start the UI!
