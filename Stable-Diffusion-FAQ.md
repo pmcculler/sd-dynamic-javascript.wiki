@@ -9,6 +9,7 @@
 ## 2. Need more than this FAQ?
 
 * First, consider the NOOB FAQ: https://civitai.com/articles/530
+
 * Next, try https://civitai.com/articles - there's a lot of stuff in there and this is just getting started.
 
 ## Helping
@@ -37,6 +38,14 @@ Just LMK you want to help - pgm
 
 * https://stable-diffusion-art.com/samplers/
 
+also
+
+* https://www.youtube.com/watch?v=JAMkYVV-n18
+
+## Can I restore old photos with Stable Diffusion?
+
+* Yes! Here's an instructional video: https://www.youtube.com/watch?v=dHQ4rkAGghs
+
 ## How does Stable Diffusion Work?
 
 * You'll need to learn a lot of stuff to know it all the way down (like, to electrons) but here's a nicely illustrated higher level explanation: https://jalammar.github.io/illustrated-stable-diffusion/
@@ -59,4 +68,4 @@ Just LMK you want to help - pgm
 
 # Is AI a problem? Are AI generated images harming artists?
 
-* Excellent questions outside the scope of this FAQ. Perhaps we will have good starting locations to learn about and discuss these questions linked here in the near future.
+* Excellent questions outside the scope of this FAQ. Perhaps we will have good starting locations to learn about and discuss these questions linked here in the future.
