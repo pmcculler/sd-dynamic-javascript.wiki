@@ -52,6 +52,10 @@ also
 
 # SDXL
 
+## My first SDXL images are coming out blurry?
+
+* The default sampler, Euler A, can make this happen. Choose a different sampler. If the image is more mis-colored than blurry, check that you are using an SDXL-specific VAE.
+
 ## Controlnet for SDXL?
 
 * Yeah apparently, see https://www.youtube.com/watch?v=5uz-HmN36ao
