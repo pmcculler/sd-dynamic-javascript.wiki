@@ -47,3 +47,7 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 ### How do I get good at prompting? There are all these awesome prompts, but I am stuck at like "1 shoe, in a bucket!!"
 
 * Loosen up, practice, look around. Many keep snippet files with parts of prompts they've seen or written; some keep all their prompts.
+
+### How do I get a cool rainbow-y effect I saw??
+
+* There are many ways, but here's one: use latent mirroring (an extension) with "alternate steps" and method "rolling channels". Then you flip on the setting "drop next to last sigma" which is normally used to denoise second order samplers, apparently, and you should get cool rainbow effects, in theory. Good luck have fun.
