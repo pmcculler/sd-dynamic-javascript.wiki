@@ -130,6 +130,10 @@
 
 * A different upscaler (see elsewhere in the FAQ) may produce results you find more pleasing.
 
+## Can I, like, make 3D models and stuff?
+
+* Sure check this out https://civitai.com/articles/1065
+
 ## User Interface
 
 ### I have to redo everything from scratch every time I start the UI!
