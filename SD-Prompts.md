@@ -36,6 +36,10 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 * It's the parts that Stable Diffusion breaks your text prompt into before if affects the software; surprisingly, perhaps, some words become 2 tokens, and others are effectively synonyms. To visualize as short prompt as token relationships, try this extension: https://github.com/hnmr293/sd-webui-evviz2 and to break prompt words into tokens and look for synonyms and more, take a look at this extension, TokenMixer: https://github.com/Nekos4Lyfe/TokenMixer
 
+### I need to tweak my image but I'm not sure how to prompt it.
+
+* You could try asking this tool to make the change in the image? https://www.timothybrooks.com/instruct-pix2pix/
+
 ### Where do I find some prompts to try?
 
 * Try these:
