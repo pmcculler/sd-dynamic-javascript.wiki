@@ -24,6 +24,14 @@
 
 * This is a bug. Creating the directory yourself will get you past it. Sorry.
 
+### I can't load or use LoRAs anymore suddenly??
+
+* If you're on at least A1111 1.5.0, then the LyCoris extension is no longer necessary and might be causing a problem. Disable it in the Extensions tab.
+
+### My LyCoris tab doesn't seem to be there anymore?
+
+* If you're on at least A1111 1.5.0, the LyCoris extension now prints a warning asking you to remove it and does nothing. Its basic functionality was absorbed by A1111 so it is no longer needed, disable it in the Extensions tab.
+
 ### My console is spammed with messages about connecting to 127.0.0.1/api/predict???
 
 * Try disabling the de-oldify extension?
