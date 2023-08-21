@@ -60,7 +60,7 @@
 
 ### Why can't I make my ranger/barbarian/dragonoid hold a sword?!
 
-* Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent.
+* Anecdotally, Stable Diffusion doesn't seem to be good at this. Be persistent. Also, this might help? https://civitai.com/models/69323/unlimited-blade-works-or-weapon-loha-beta
 
 ### How can I get multiple characters on the same background?
 
