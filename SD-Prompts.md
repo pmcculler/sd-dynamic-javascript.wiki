@@ -10,6 +10,10 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 * Here is a pretty comprehensive overview of the terms from photography that can be inserted into prompts to hint how you want the viewpoint oriented in terms of distance and angle to the subject. Note that it *is* written in Chinese, but machine translation seems to be pretty effective to English, anyway. https://blog.256pages.com/stable-diffusion-prompt-distance/
 
+# How can I make a comic book with panels?
+
+* Try "(multi-panel image:1.3)" in your prompt, or this embedding might help, dunno? https://civitai.com/models/71889?modelVersionId=76636
+
 ### I've seen stuff like this: \\(style\\) in prompts, what's that?
 
 * That's escaping the ( and ) characters so '\\(style\\)' is *treated* as the word '(style)' and not as if it was the word 'style' with emphasis. Full explanation here: https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features#attentionemphasis
