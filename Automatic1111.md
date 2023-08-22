@@ -24,6 +24,10 @@
 
 * This is a bug. Creating the directory yourself will get you past it. Sorry.
 
+### I got this messages about NaNs and I didn't do nothin'n. "NansException: A tensor with all NaNs was produced in Unet."
+
+* Try making an image with another model once then coming back to the one you're using now. Yeah, it sucks. Some kinda bug.
+
 ### I can't load or use LoRAs anymore suddenly??
 
 * If you're on at least A1111 1.5.0, then the LyCoris extension is no longer necessary and might be causing a problem. Disable it in the Extensions tab.
