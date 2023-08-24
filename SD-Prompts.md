@@ -56,7 +56,7 @@ Here we talk about all things prompting. Some may just be an outline as a remind
 
 ### How do I get good at prompting? There are all these awesome prompts, but I am stuck at like "1 shoe, in a bucket!!"
 
-* Loosen up, practice, look around. Many keep snippet files with parts of prompts they've seen or written; some keep all their prompts.
+* Loosen up, practice, look around. Many keep snippet files with parts of prompts they've seen or written; some keep all their prompts. While I work on expanding this answer, take a look at this guide: https://stable-diffusion-art.com/prompt-guide/
 
 ### How do I get a cool rainbow-y effect I saw??
 
