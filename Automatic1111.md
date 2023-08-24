@@ -110,6 +110,8 @@
 
 * Denoising in img2img: if just upscaling, denoise at around 0.2 - 0.3. Original mode, use about 0.5, for fill, use around 0.75.
 
+* And here's a great 9 minute video on the topic: https://www.youtube.com/watch?v=ocDWBDnDKt0
+
 ### How do I train my own models?
 
 * Out of scope of the FAQ to cover in detail, but take a look at
