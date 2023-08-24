@@ -14,6 +14,10 @@
 
 ## Various Problems!
 
+### I get this complaint every time though I ain't done nothing, should I be worried / do something? "no module: 'xformers'. Processing without..." and so on 3 times.
+
+* If you have made no attempt to use xformers, a kind of optimization technique, then it is completely safe to ignore this. The warning is frankly confusing and probably shouldn't happen. It just freaks people out for no reason.
+
 ### I can't switch to this cool checkpoint, it gives me an error ""Error while deserializing header: MetadataIncompleteBuffer" !
 
 * The file is incomplete or corrupted. Delete the checkpoint file (in stable-diffusion-webui/models/Stable-diffusion unless you moved it) and download it again. Sorry!
