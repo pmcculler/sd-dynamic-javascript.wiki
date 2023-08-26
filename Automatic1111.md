@@ -236,7 +236,7 @@
 
 ### Can I make my stuff **glow**??
 
-* Probably look into this https://civitai.com/models/80549/color-based-picture-control-controlnet
+* Probably look into this https://civitai.com/models/80536/lighting-based-picture-control-controlne
 
 ### Can I train Controlnet myself?
 
