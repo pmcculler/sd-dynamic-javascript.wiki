@@ -234,6 +234,10 @@
 
 * Maybe? Try it.
 
+### Can I make my stuff **glow**??
+
+* Probably look into this https://civitai.com/models/80549/color-based-picture-control-controlnet
+
 ### Can I train Controlnet myself?
 
 * Here's the guide on how to do that: https://github.com/lllyasviel/ControlNet/blob/main/docs/train.md
