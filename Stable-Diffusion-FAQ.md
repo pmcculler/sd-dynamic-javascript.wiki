@@ -50,6 +50,10 @@ also
 
 * You'll need to learn a lot of stuff to know it all the way down (like, to electrons) but here's a nicely illustrated higher level explanation: https://jalammar.github.io/illustrated-stable-diffusion/
 
+## Can I colorize old photos?
+
+* Yes, try looking at this: https://civitai.com/models/80549/color-based-picture-control-controlnet
+
 # SDXL
 
 ## My first SDXL images are coming out blurry?
