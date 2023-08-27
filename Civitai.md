@@ -7,6 +7,10 @@
 
 * Civitai Link is an integration platform for supporters. https://github.com/civitai/civitai/wiki/Civitai-Link-Integration - extension here: https://github.com/civitai/sd_civitai_extension
 
+### What are all these checkpoints, there are a million of them
+
+* This compares a *lot* of them, easy! https://docs.google.com/spreadsheets/d/1H4oUztNvLmAPruKixS1edJd21KIHwmKC-XTzcbYwUuA/edit#gid=0
+
 ### Can I use this model for commercial purposes-
 
 * Maybe. Check the model description on Civitai, like so.
