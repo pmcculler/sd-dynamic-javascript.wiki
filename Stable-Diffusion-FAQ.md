@@ -56,6 +56,10 @@ also
 
 # SDXL
 
+## Perf??
+
+* https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Optimum-SDXL-Usage
+
 ## My first SDXL images are coming out blurry?
 
 * The default sampler, Euler A, can make this happen. Choose a different sampler. If the image is more mis-colored than blurry, check that you are using an SDXL-specific VAE.
