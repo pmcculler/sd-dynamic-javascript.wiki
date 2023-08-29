@@ -13,7 +13,7 @@
 * Or here's a way to do it in one click or so on Windows: https://www.youtube.com/watch?v=rtUpIY9Opjs&t=511s
 
 
-### How can In install the release candidate?
+### How can I install the release candidate?
 
 * This method works for any release candidate, not just 1.6.0: https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/12751#
 
