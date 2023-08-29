@@ -54,6 +54,10 @@ also
 
 * Yes, try looking at this: https://civitai.com/models/80549/color-based-picture-control-controlnet
 
+## Whatever tf is a VAE?
+
+* https://www.reddit.com/r/StableDiffusion/comments/zamt9y/what_is_vae/
+
 # SDXL
 
 ## Perf??
