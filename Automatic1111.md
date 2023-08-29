@@ -12,6 +12,11 @@
 * You can do a git pull, if you know how to do that.
 * Or here's a way to do it in one click or so on Windows: https://www.youtube.com/watch?v=rtUpIY9Opjs&t=511s
 
+
+### How can In install the release candidate?
+
+* This method works for any release candidate, not just 1.6.0: https://github.com/AUTOMATIC1111/stable-diffusion-webui/discussions/12751#
+
 ## Various Problems!
 
 ### I get this complaint every time though I ain't done nothing, should I be worried / do something? "no module: 'xformers'. Processing without..." and so on 3 times.
