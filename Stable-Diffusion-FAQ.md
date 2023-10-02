@@ -4,7 +4,7 @@
 
 ## 1. If you are a complete beginner
 
-* https://civitai.com/articles/41/theallys-100percent-beginner-guide-to-getting-started-in-generative-ai-art
+* https://education.civitai.com/civitais-100-beginners-guide-to-generative-ai-art/
 
 ## 2. Need more than this FAQ?
 
